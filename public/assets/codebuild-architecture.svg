@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" role="img" aria-label="Native AWS CI/CD — CodeBuild to ECS Fargate">
+<rect width="920" height="340" rx="18" fill="#0b1220"/>
+<text x="28" y="38" fill="#e5e7eb" font-family="Arial,sans-serif" font-size="20" font-weight="700">Native AWS CI/CD — CodeBuild to ECS Fargate</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#34d399"/></marker></defs>
+<line x1="160" y1="175" x2="195" y2="175" stroke="#34d399" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="350" y1="175" x2="385" y2="175" stroke="#34d399" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="540" y1="160" x2="575" y2="120" stroke="#34d399" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="655" y1="150" x2="655" y2="200" stroke="#34d399" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="30" y="140" width="130" height="70" rx="12" fill="#111827" stroke="#38bdf8" stroke-width="2"/>
+<text x="95.0" y="171.0" fill="#f9fafb" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">GitHub</text>
+<text x="95.0" y="195.0" fill="#9ca3af" font-family="Arial,sans-serif" font-size="12.5" text-anchor="middle">code push</text>
+<rect x="200" y="140" width="150" height="70" rx="12" fill="#111827" stroke="#f59e0b" stroke-width="2"/>
+<text x="275.0" y="171.0" fill="#f9fafb" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">CodePipeline</text>
+<text x="275.0" y="195.0" fill="#9ca3af" font-family="Arial,sans-serif" font-size="12.5" text-anchor="middle">orchestration</text>
+<rect x="390" y="140" width="150" height="70" rx="12" fill="#111827" stroke="#f59e0b" stroke-width="2"/>
+<text x="465.0" y="171.0" fill="#f9fafb" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">CodeBuild</text>
+<text x="465.0" y="195.0" fill="#9ca3af" font-family="Arial,sans-serif" font-size="12.5" text-anchor="middle">Docker build</text>
+<rect x="580" y="80" width="150" height="70" rx="12" fill="#111827" stroke="#34d399" stroke-width="2"/>
+<text x="655.0" y="111.0" fill="#f9fafb" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">Amazon ECR</text>
+<text x="655.0" y="135.0" fill="#9ca3af" font-family="Arial,sans-serif" font-size="12.5" text-anchor="middle">image registry</text>
+<rect x="580" y="205" width="150" height="70" rx="12" fill="#111827" stroke="#34d399" stroke-width="2"/>
+<text x="655.0" y="236.0" fill="#f9fafb" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">ECS Fargate</text>
+<text x="655.0" y="260.0" fill="#9ca3af" font-family="Arial,sans-serif" font-size="12.5" text-anchor="middle">behind ALB</text>
+</svg>

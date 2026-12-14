@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" role="img" aria-label="Static website — S3, CloudFront, Route 53, Terraform">
+<rect width="920" height="340" rx="18" fill="#0b1220"/>
+<text x="28" y="38" fill="#e5e7eb" font-family="Arial,sans-serif" font-size="20" font-weight="700">Static website — S3, CloudFront, Route 53, Terraform</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#34d399"/></marker></defs>
+<line x1="170" y1="175" x2="210" y2="175" stroke="#34d399" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="385" y1="175" x2="425" y2="175" stroke="#34d399" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="600" y1="175" x2="640" y2="175" stroke="#34d399" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="30" y="140" width="140" height="70" rx="12" fill="#111827" stroke="#38bdf8" stroke-width="2"/>
+<text x="100.0" y="171.0" fill="#f9fafb" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">Route 53</text>
+<text x="100.0" y="195.0" fill="#9ca3af" font-family="Arial,sans-serif" font-size="12.5" text-anchor="middle">custom domain</text>
+<rect x="215" y="140" width="170" height="70" rx="12" fill="#111827" stroke="#f59e0b" stroke-width="2"/>
+<text x="300.0" y="171.0" fill="#f9fafb" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">CloudFront</text>
+<text x="300.0" y="195.0" fill="#9ca3af" font-family="Arial,sans-serif" font-size="12.5" text-anchor="middle">HTTPS · ACM · OAC</text>
+<rect x="430" y="140" width="170" height="70" rx="12" fill="#111827" stroke="#34d399" stroke-width="2"/>
+<text x="515.0" y="171.0" fill="#f9fafb" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">Private S3 bucket</text>
+<text x="515.0" y="195.0" fill="#9ca3af" font-family="Arial,sans-serif" font-size="12.5" text-anchor="middle">static origin</text>
+<rect x="645" y="140" width="180" height="70" rx="12" fill="#111827" stroke="#a78bfa" stroke-width="2"/>
+<text x="735.0" y="171.0" fill="#f9fafb" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">Terraform</text>
+<text x="735.0" y="195.0" fill="#9ca3af" font-family="Arial,sans-serif" font-size="12.5" text-anchor="middle">all infra as code</text>
+</svg>
