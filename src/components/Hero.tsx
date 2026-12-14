@@ -26,7 +26,7 @@ const Hero = () => {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
             </span>
-            Available for new opportunities
+            AWS Certified Solutions Architect – Associate (SAA-C03)
           </motion.div>
           
           <h1 className="text-5xl md:text-7xl font-bold tracking-tight mb-6 leading-tight">
@@ -38,8 +38,8 @@ const Hero = () => {
           </h2>
           
           <p className="text-lg text-gray-400 mb-10 max-w-xl leading-relaxed">
-            I specialize in building scalable, secure, and automated cloud infrastructures. 
-            AWS Certified Solutions Architect with a passion for CI/CD, containerization, and infrastructure as code.
+            I build and automate cloud infrastructure on AWS: containerized applications on ECS Fargate,
+            infrastructure as code with Terraform, and CI/CD pipelines with GitHub Actions and AWS CodeBuild.
           </p>
           
           <div className="flex flex-wrap gap-4">
@@ -84,7 +84,7 @@ const Hero = () => {
               <div className="flex items-center justify-between">
                 <div>
                   <p className="text-xs font-mono text-emerald-400 mb-1">Current Role</p>
-                  <p className="text-sm font-semibold text-white">Aspiring DevOps Engineer</p>
+                  <p className="text-sm font-semibold text-white">DevOps Intern, Davine Technology</p>
                 </div>
                 <div className="w-10 h-10 rounded-full bg-neutral-900 flex items-center justify-center border border-white/10">
                   <Cloud className="w-5 h-5 text-blue-400" />

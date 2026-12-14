@@ -25,8 +25,9 @@ const About = () => {
                 My journey in tech is driven by a fascination for automation and the challenge of building infrastructure that scales seamlessly.
               </p>
               <p>
-                With hands-on experience in deploying scalable applications on AWS using EC2, VPC, and S3, I've developed a strong foundation in 
-                containerization with Docker, CI/CD pipelines with Jenkins, and orchestration with Kubernetes.
+                My hands-on work spans multi-tier AWS architectures, Docker containerization, Terraform infrastructure
+                as code, and automated CI/CD with GitHub Actions and AWS CodeBuild — documented end to end in my
+                GitHub repositories with architecture diagrams and deployment evidence.
               </p>
               <p>
                 My philosophy is centered around <span className="text-emerald-400 italic">"Infrastructure as Code"</span> and 
@@ -39,7 +40,7 @@ const About = () => {
               <div className="p-6 glass-card border-white/5">
                 <GraduationCap className="w-8 h-8 text-emerald-500 mb-4" />
                 <h4 className="text-white font-bold mb-1">Education</h4>
-                <p className="text-xs text-gray-500">Bachelor of Commerce<br/>Doranda College, Ranchi University</p>
+                <p className="text-xs text-gray-500">B.Com, Doranda College<br/>Ranchi University (2018–2021)</p>
               </div>
               <div className="p-6 glass-card border-white/5">
                 <Award className="w-8 h-8 text-blue-500 mb-4" />
@@ -91,8 +92,8 @@ const About = () => {
                 <h3 className="text-xl font-bold text-white">Community Involvement</h3>
               </div>
               <p className="text-sm text-gray-500">
-                Volunteer at <span className="text-emerald-400">TrainWithShubham Community</span>. 
-                Assisting with live sessions and engaging learners in DevOps, Kubernetes, and AWS.
+                Volunteer at <span className="text-emerald-400">TrainWithShubham Community</span> since Apr 2025,
+                supporting 8,500+ learners with live sessions and troubleshooting in AWS, Docker, Kubernetes, and Linux.
               </p>
             </motion.div>
           </div>

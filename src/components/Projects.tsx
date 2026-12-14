@@ -33,7 +33,7 @@ const Projects = () => {
               transition={{ delay: 0.1 }}
               className="text-gray-400 max-w-xl"
             >
-              A selection of my work demonstrating cloud architecture, CI/CD automation, and full-stack development.
+              Architecture diagrams reflect each repository's documented design. Full walkthroughs and deployment evidence are in the linked repos.
             </motion.p>
           </div>
 
@@ -69,6 +69,14 @@ const Projects = () => {
                 transition={{ duration: 0.3 }}
                 className="glass-card overflow-hidden group hover:border-emerald-500/30 transition-all flex flex-col h-full"
               >
+                {project.image && (
+                  <img
+                    src={project.image}
+                    alt={project.imageAlt || project.title}
+                    loading="lazy"
+                    className="w-full aspect-[920/340] object-cover border-b border-dark-border"
+                  />
+                )}
                 <div className="p-8 flex flex-col h-full">
                   <div className="flex items-center justify-between mb-6">
                     <div className="w-12 h-12 rounded-xl bg-neutral-900 border border-neutral-800 flex items-center justify-center text-emerald-400 group-hover:text-emerald-300 transition-colors">

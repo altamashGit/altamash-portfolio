@@ -63,7 +63,7 @@ const Contact = () => {
               transition={{ delay: 0.1 }}
               className="text-gray-400 text-lg mb-10 leading-relaxed"
             >
-              I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.
+              Open to DevOps, Cloud, SRE, and Infrastructure roles — remote, anywhere in India, Gulf, or Japan.
             </motion.p>
 
             <div className="space-y-6">
@@ -98,7 +98,7 @@ const Contact = () => {
                 <div>
                   <p className="text-xs font-mono text-neutral-600 uppercase tracking-widest mb-1">GitHub</p>
                   <a href={SOCIAL_LINKS.github} target="_blank" rel="noopener noreferrer" className="text-white hover:text-gray-400 transition-colors font-medium">
-                    altamashalam102
+                    altamashGit
                   </a>
                 </div>
               </div>
