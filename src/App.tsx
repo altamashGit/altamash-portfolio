@@ -2,7 +2,9 @@ import React from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
+import Experience from './components/Experience';
 import Skills from './components/Skills';
+import Certifications from './components/Certifications';
 import Projects from './components/Projects';
 import Workflow from './components/Workflow';
 import Contact from './components/Contact';
@@ -17,8 +19,10 @@ export default function App() {
       <main>
         <Hero />
         <About />
+        <Experience />
         <Skills />
         <Projects />
+        <Certifications />
         <Workflow />
         <Contact />
       </main>
